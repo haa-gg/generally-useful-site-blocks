@@ -1,0 +1,45 @@
+{
+    "name": "gusb/comparison-table",
+    "version": "0.2.0",
+    "title": "Comparison Table",
+    "category": "widgets",
+    "icon": "editor-table",
+    "description": "A dynamic comparison table for any post type.",
+    "attributes": {
+        "postType": {
+            "type": "string",
+            "default": "post"
+        },
+        "orderBy": {
+            "type": "string",
+            "default": "date"
+        },
+        "order": {
+            "type": "string",
+            "default": "desc"
+        },
+        "columns": {
+            "type": "array",
+            "default": [
+                {
+                    "header": "Title",
+                    "field": "title",
+                    "imageField": "",
+                    "overrideImageSize": false,
+                    "imageWidth": 40,
+                    "type": "text"
+                }
+            ]
+        },
+        "useDefaultStyles": {
+            "type": "boolean",
+            "default": true
+        }
+    },
+    "supports": {
+        "html": false
+    },
+    "textdomain": "generally-useful-site-blocks",
+    "editorScript": "file:../../build/index.js",
+    "render": "file:./render.php"
+}

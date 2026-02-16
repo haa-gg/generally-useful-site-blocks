@@ -1,0 +1,68 @@
+.gusb-logo-carousel-wrapper {
+    margin: 2em 0;
+    width: 100%;
+    min-height: 100px;
+
+    .splide__list {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        display: flex;
+    }
+
+    .splide__slide {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px;
+        min-width: 100px;
+    }
+
+    .logo-item {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s ease;
+        opacity: var(--logo-opacity, 1);
+
+        img {
+            max-width: 100%;
+            height: auto;
+            max-height: 120px;
+            object-fit: contain;
+            transition: all 0.3s ease;
+        }
+
+        &.is-grayscale img {
+            filter: grayscale(100%);
+        }
+
+        &:hover {
+            opacity: 1 !important;
+
+            img {
+                filter: grayscale(0) !important;
+                transform: scale(1.05);
+            }
+        }
+    }
+}
+
+// Editor-specific tweaks
+.logo-carousel-preview {
+    background: #f9f9f9;
+    border: 1px dashed #ccc;
+    padding: 20px;
+    margin-top: 10px;
+
+    .dynamic-preview,
+    .manual-preview {
+        h3 {
+            margin-top: 0;
+            font-size: 14px;
+            color: #666;
+            text-transform: uppercase;
+        }
+    }
+}

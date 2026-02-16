@@ -1,0 +1,48 @@
+// Add block specific styles here if needed
+// Currently inheriting from theme style.css
+
+.rec-table {
+    &.has-default-styles {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+
+        th,
+        td {
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f4f4f4;
+        }
+
+        .column-content-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .column-image {
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            img.column-logo {
+                max-width: 100%;
+                height: auto;
+                display: block;
+
+                &:not(.has-custom-width) {
+                    max-width: 40px;
+                    max-height: 40px;
+                }
+            }
+        }
+
+        .column-text {
+            flex-grow: 1;
+        }
+    }
+}

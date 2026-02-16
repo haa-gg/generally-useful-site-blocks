@@ -1,0 +1,72 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "gusb/logo-carousel",
+    "version": "0.1.0",
+    "title": "Logo Carousel",
+    "category": "widgets",
+    "icon": "images-alt2",
+    "description": "A responsive logo carousel with dynamic post fetching or manual upload modes.",
+    "supports": {
+        "html": false,
+        "align": [
+            "wide",
+            "full"
+        ]
+    },
+    "attributes": {
+        "mode": {
+            "type": "string",
+            "default": "dynamic"
+        },
+        "postType": {
+            "type": "string",
+            "default": "post"
+        },
+        "logoField": {
+            "type": "string",
+            "default": ""
+        },
+        "linkField": {
+            "type": "string",
+            "default": ""
+        },
+        "items": {
+            "type": "array",
+            "default": []
+        },
+        "perPage": {
+            "type": "number",
+            "default": 5
+        },
+        "autoplay": {
+            "type": "boolean",
+            "default": true
+        },
+        "speed": {
+            "type": "number",
+            "default": 2000
+        },
+        "gap": {
+            "type": "number",
+            "default": 30
+        },
+        "grayscale": {
+            "type": "boolean",
+            "default": true
+        },
+        "opacity": {
+            "type": "number",
+            "default": 0.5
+        },
+        "infinite": {
+            "type": "boolean",
+            "default": true
+        }
+    },
+    "textdomain": "generally-useful-site-blocks",
+    "editorScript": "file:../../build/index.js",
+    "viewScript": "file:../../build/view.js",
+    "render": "file:./render.php",
+    "style": "file:../../build/style-index.css"
+}

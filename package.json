@@ -1,0 +1,12 @@
+{
+    "name": "generally-useful-site-blocks",
+    "version": "1.0.0",
+    "description": "Generally Useful Site Blocks",
+    "scripts": {
+        "build": "wp-scripts build src/index.js src/logo-carousel/view.js --output-path=build",
+        "start": "wp-scripts start src/index.js src/logo-carousel/view.js --output-path=build"
+    },
+    "devDependencies": {
+        "@wordpress/scripts": "^31.4.0"
+    }
+}
